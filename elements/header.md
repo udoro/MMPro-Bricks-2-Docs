@@ -48,7 +48,7 @@ At the top of the page. Empty: the normal color.
 | **Text Color** color picker | Normal color | Text in the header rows, for example a utility bar. |
 | **Menu Item Color** color picker | Normal color | Top-level menu items. |
 | **Menu Item Hover Color** color picker | Normal color |  |
-| **SVG Color** color picker | Normal color | SVG icons and SVG logos in the header, not inside dropdowns. |
+| **SVG Color** color picker | Normal color | SVG icons in the header. Not the logo, the dropdown arrows or what's inside dropdowns. |
 | **Logo Color** color picker | Normal color | Text and SVG logos. Image logos keep their colors. |
 | **Toggle Color** color picker | Normal color | The mobile toggle and its label. |
 
@@ -64,7 +64,7 @@ At the top of the page, while a dropdown is open or an item is hovered. Desktop 
 | **Text Color** color picker | Normal color | Text in the header rows, for example a utility bar. |
 | **Menu Item Color** color picker | Normal color | Top-level menu items. |
 | **Menu Item Hover Color** color picker | Normal color |  |
-| **SVG Color** color picker | Normal color | SVG icons and SVG logos in the header, not inside dropdowns. |
+| **SVG Color** color picker | Normal color | SVG icons in the header. Not the logo, the dropdown arrows or what's inside dropdowns. |
 | **Logo Color** color picker | Normal color | Text and SVG logos. Image logos keep their colors. |
 | **Toggle Color** color picker | Normal color | The mobile toggle and its label. |
 
@@ -80,7 +80,7 @@ Once the page has scrolled.
 | **Text Color** color picker | Normal color | Text in the header rows, for example a utility bar. |
 | **Menu Item Color** color picker | Normal color | Top-level menu items. |
 | **Menu Item Hover Color** color picker | Normal color |  |
-| **SVG Color** color picker | Normal color | SVG icons and SVG logos in the header, not inside dropdowns. |
+| **SVG Color** color picker | Normal color | SVG icons in the header. Not the logo, the dropdown arrows or what's inside dropdowns. |
 | **Logo Color** color picker | Normal color | Text and SVG logos. Image logos keep their colors. |
 | **Toggle Color** color picker | Normal color | The mobile toggle and its label. |
 
@@ -96,7 +96,7 @@ Once the page has scrolled, while a dropdown is open or an item is hovered. Desk
 | **Text Color** color picker | Normal color | Text in the header rows, for example a utility bar. |
 | **Menu Item Color** color picker | Normal color | Top-level menu items. |
 | **Menu Item Hover Color** color picker | Normal color |  |
-| **SVG Color** color picker | Normal color | SVG icons and SVG logos in the header, not inside dropdowns. |
+| **SVG Color** color picker | Normal color | SVG icons in the header. Not the logo, the dropdown arrows or what's inside dropdowns. |
 | **Logo Color** color picker | Normal color | Text and SVG logos. Image logos keep their colors. |
 | **Toggle Color** color picker | Normal color | The mobile toggle and its label. |
 
@@ -110,7 +110,7 @@ While the mobile menu is open.
 | --- | --- | --- |
 | **Header Background** color picker | Normal color | Every header row. |
 | **Text Color** color picker | Normal color | Text in the header rows, for example a utility bar. |
-| **SVG Color** color picker | Normal color | SVG icons and SVG logos in the header, not inside dropdowns. |
+| **SVG Color** color picker | Normal color | SVG icons in the header. Not the logo, the dropdown arrows or what's inside dropdowns. |
 | **Logo Color** color picker | Normal color | Text and SVG logos. Image logos keep their colors. |
 | **Toggle Color** color picker | Normal color | The mobile toggle and its label. |
 
