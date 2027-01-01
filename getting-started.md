@@ -67,11 +67,11 @@ DWC Header
     │   ├── DWC Dropdown        "Resources"     Blog, Guides, Help center
     │   │   └── DWC Dropdown    "Company"       About, Careers, Contact
     │   ├── DWC Menu Item       "Pricing"       with a "New" badge
-    │   └── DWC Menu Item       "Get started"
+    │   └── DWC Menu Item       "Get started"   a button
     └── DWC Mobile Toggle
 ```
 
-Change the texts and links, and delete what you don't need. To turn **Get started** into a button, select the **DWC Nav** and set **CTA Button** to **Last Item**.
+Change the texts and links, and delete what you don't need. **Get started** is a button because **CTA Button** on the **DWC Nav** is set to **Last Item**. Don't want a button? Set it to **None**.
 
 **With one of our headers**
 

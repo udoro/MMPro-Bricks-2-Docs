@@ -44,8 +44,7 @@ Keep the old header as a draft until you're happy with the new one.
 
 1. Open your old header in Bricks. In the Structure panel, right-click the **Content Inner** element of the mega menu and choose **Copy**.
 2. Open your new header. Right-click the **DWC Mega Menu** and choose **Paste**.
-3. Select the pasted **Content Inner** and change its **HTML tag** from `li` to `div`. Don't skip this, or the content shows up in the header itself.
-4. Compare it with the old menu. Some small styles came from the 1.x code, for example lists without bullets. Set those on the elements themselves.
+3. Compare it with the old menu. Some small styles came from the 1.x code, for example lists without bullets. Set those on the elements themselves.
 
 ***
 

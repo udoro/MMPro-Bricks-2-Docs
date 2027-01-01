@@ -4,7 +4,9 @@ icon: book-open
 
 # Documentation
 
-**Mega Menu Pro + Header Builder for Bricks** is a WordPress plugin. It adds header and menu elements to the Bricks builder: mega menus, dropdowns, tabs, a mobile menu, and sticky or overlay headers.
+**Mega Menu Pro + Header Builder for Bricks** is a WordPress plugin. You build your header in Bricks with its own elements: the header, the menu row, extra header rows, the logo, the menu, dropdowns, mega menus and tabs.
+
+The menu is fully responsive. On small screens the same menu opens as a mobile menu, so you don't build a second one. The header can be sticky, or overlay your first section. You turn both on in the header's settings.
 
 Every option is a setting in the Bricks panel. You don't need attributes, code blocks or custom CSS.
 
@@ -18,13 +20,13 @@ This documentation covers version **2.0.0**.
 
 ## What it can do
 
+* **Header rows.** The menu row holds the logo, the menu and the menu button. Add more rows above or below it, for example with a phone number.
 * **Mega menus.** Wide panels you fill with any Bricks elements: columns, images, buttons, posts.
 * **Dropdowns.** Lists of links that open under a menu item. You can put dropdowns inside dropdowns.
 * **Tabs.** Tabs down the side of a mega menu, or a hero section with tabs on a page.
-* **Mobile menu.** It slides in from any side. Submenus slide in or open in place, and visitors can swipe to go back.
+* **Fully responsive.** On small screens your menu becomes a mobile menu that slides in from any side. Submenus slide in or open in place, and visitors can swipe to go back.
 * **Offcanvas Mode.** The mobile menu on every screen size, opened by the menu button.
-* **Sticky and overlay headers.** The header stays at the top, hides rows while the page scrolls, or floats over your first section.
-* **More rows.** Add a row above or below the menu, for example with a phone number.
+* **Sticky and overlay.** Settings of the header: it stays at the top, hides rows while the page scrolls, or floats over your first section.
 * **Open in Menu.** Any link on your site can open a menu in the header.
 * **WordPress menus and query loops.** Fill the menu from **Appearance > Menus**, or from your posts and categories.
 * **Templates.** Ready mega menus, headers and pages in the Bricks builder. See [Templates](templates.md).
