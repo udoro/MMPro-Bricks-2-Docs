@@ -108,11 +108,15 @@ There's less space on a phone. You can move elements to another place as soon as
 
 Select the **DWC Menu Item**, open the **Relocation** group and choose a **Mode**:
 
-| Mode | What happens on mobile |
-| --- | --- |
-| **Move to header on mobile** | The item leaves the menu and stays in the header, next to the menu button. Good for a "Book now" button. |
-| **Move to a container on mobile** | The item moves into the element you enter in **Target Container**. Enter its ID or class, for example `#my-div` or `.my-class`. |
-| **Move to mobile menu footer** | The item moves to the bottom of the mobile menu. |
+| Mode | What happens on mobile | Where to style it |
+| --- | --- | --- |
+| **Move to header on mobile** | The item leaves the menu and stays in the header, next to the menu button. Good for a "Book now" button. | DWC Nav, **Breakout Items** group |
+| **Move to a container on mobile** | The item moves into the element you enter in **Target Container**. Enter its ID or class, for example `#my-div` or `.my-class`. | The **Item** group of the DWC Menu Item |
+| **Move to mobile menu footer** | The item moves to the bottom of the mobile menu. | DWC Nav, **Mobile Menu Footer** group. The text looks like **Mobile Menu Items** |
+
+Buttons keep the look you set in the **CTA Buttons** group of the DWC Nav.
+
+Two buttons in the mobile menu footer stand side by side. Everything else is stacked. To change this, select the DWC Nav, open the **Mobile Menu Footer** group and set **Layout** to **Stacked** or **Side by Side**. Items that don't have enough room go below each other.
 
 If the logo, the button and the menu button don't all fit on a small phone, set **Return To Menu Below** to a small breakpoint. Below it, the item goes back into the menu.
 

@@ -80,7 +80,7 @@ A search or a shopping bag shouldn't hide inside the mobile menu. You can keep i
 2. Turn on **Breakout**. The item now stays in the header, next to the menu button.
 3. Optional: set **Submenu Reveal (mobile)** to **Accordion**. The panel then opens downwards, without a back button. Turn on **Fill Screen** to make it reach the bottom of the screen.
 
-Items in the header get a thin border on mobile. To remove it, select the DWC Nav, open the **Breakout Items** group and set **Border Width** to `0px`.
+Items in the header get a thin border on mobile. To remove it, select the DWC Nav, open the **Breakout Items** group and set **Border Width** to `0px`. You find their colors, font size and radius there too.
 
 ***
 

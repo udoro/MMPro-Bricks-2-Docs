@@ -50,6 +50,12 @@ Shows when **Text** is set.
 
 ### Relocation
 
+Style it in DWC Nav > Breakout Items. For a button: DWC Nav > CTA Buttons.
+
+Style it in DWC Nav > Mobile Menu Footer and Mobile Menu Items. For a button: DWC Nav > CTA Buttons.
+
+It takes the text color of the container. Change it in the Item group of this element.
+
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Mode** dropdown | None | Moves this item out of the menu on mobile, for example a button that stays next to the menu button. Options: None, Move to header on mobile, Move to a container on mobile, Move to mobile menu footer. |

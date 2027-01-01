@@ -39,6 +39,8 @@ See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md#mega-menus).
 
 ### Mobile Behaviour
 
+Style it in DWC Nav > Breakout Items.
+
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Submenu Reveal (mobile)** dropdown | As set on the DWC Nav | How this submenu opens in the mobile menu. Options: Slide, Accordion. |

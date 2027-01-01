@@ -115,8 +115,8 @@ For every panel: nested dropdowns and mega menus.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Offset Gap** size field | `0px` | Space between the header and the dropdowns. |
-| **Caret** toggle | Off | A pointer above the open panel. Set an Offset Gap to see it. |
+| **Offset Gap** size field | 0px. 16px with Stripe Style | Space between the header and the dropdowns. |
+| **Caret** toggle | Off | A pointer above the open panel, as big as the Offset Gap allows. Set an Offset Gap to see it. Stripe Style has its own. |
 | **Background** color picker | `var(--white, #fff)` |  |
 | **Shadow** shadow field | `0 5px 50px -10px rgb(0 0 0 / 20%)` |  |
 | **Radius** size field | `0px` |  |
@@ -154,7 +154,7 @@ For every panel: nested dropdowns and mega menus.
 | **Blend Open Dropdowns** dropdown | On | Square corners where open dropdowns touch. |
 | **Active Overlay** dropdown | On | Dims the parent while a nested dropdown is open. |
 | **Active Overlay Color** color picker | `rgb(30 50 100 / 10%)` | Shows when **Active Overlay** is not **Off**. |
-| **Inactive Blur** size field | `0px` | Shows when **Active Overlay** is not **Off**. |
+| **Inactive Blur** size field | No blur | Blurs the other items of the parent, not the open one. Shows when **Active Overlay** is not **Off**. |
 | **Nested Buffer Width** size field | `50px` | An invisible area beside nested dropdowns that keeps them open. |
 
 ### Nested Dropdown Items
@@ -184,6 +184,7 @@ For every panel: nested dropdowns and mega menus.
 | --- | --- | --- |
 | **Animation** dropdown | None | What happens when the mouse moves from one mega menu to the next. Stripe Style: one panel glides and resizes. Adaptive Height: the header grows or shrinks to the next menu. You see it on the live site, not in the builder. Options: None, Stripe Style, Adaptive Height. |
 | **Animate Adaptive Content** toggle | Off | The content slides in from the side. Shows when **Animation** is **Adaptive Height**. |
+| **No Caret** toggle | Off | Stripe Style shows a pointer above the open panel. With an Offset Gap of 0 it goes by itself. Shows when **Animation** is **Stripe Style**. |
 
 **Style**
 
@@ -283,15 +284,36 @@ The mobile menu can also show on desktop (Offcanvas Mode), so it has its own set
 
 ### Breakout Items
 
-Items moved into the header on mobile: DWC Menu Item > Relocation, DWC Mega Menu > Breakout.
+Items moved into the header on mobile: DWC Menu Item > Relocation, DWC Mega Menu > Breakout. Buttons keep the look of CTA Buttons.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
+| **Color** color picker | Mobile Menu Items > Color |  |
+| **Hover Color** color picker | Mobile Menu Items > Hover Color |  |
+| **Background** color picker | Mobile Menu Items > Background |  |
+| **Hover Background** color picker | Background |  |
+| **Font Size** size field | Mobile Menu Items > Font Size |  |
+| **Font Weight** text field | `Mobile Menu Items > Font Weight` |  |
 | **Border Width** size field | `1px` |  |
 | **Border Style** dropdown | Solid | Options: Solid, Dashed, Dotted, Double. |
 | **Border Color** color picker | Primary Color at 50% |  |
 | **Inline Padding** size field | `0.5em` |  |
 | **Block Padding** size field | `0.25em` |  |
+| **Radius** size field | Menu Items > Radius |  |
+
+### Mobile Menu Footer
+
+Shows when **Advanced > Breakin Into Nav List** is off.
+
+Items moved to the bottom of the mobile menu: DWC Menu Item > Relocation. They look like Mobile Menu Items, buttons like CTA Buttons. Live site only.
+
+| Setting | Default | What it does |
+| --- | --- | --- |
+| **Layout** dropdown | Automatic | Automatic: two buttons stand side by side, everything else is stacked. Items without enough room go below each other. Options: Automatic, Stacked, Side by Side. |
+| **Gap** size field | `16px` |  |
+| **Background** color picker | Mobile Menu > Background |  |
+| **Inline Padding** size field | Mobile Menu Items > Inline Padding |  |
+| **Block Padding** size field | Mobile Menu Items > Block Padding |  |
 
 ### Back Button
 
