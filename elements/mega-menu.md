@@ -59,6 +59,7 @@ Style it in DWC Nav > Breakout Items.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Appearance** dropdown | Text | Button: a pill with the text. Icon: a round icon, for example search or cart. Options: Text, Button, Icon. |
+| **Stays With** dropdown | Menu Items | For a DWC Nav with CTA buttons and Non-Button Items Alignment: where this item goes when the two stand apart. Options: Menu Items, CTA Buttons. Shows when **Appearance** is not **Text**. |
 
 **Button**
 

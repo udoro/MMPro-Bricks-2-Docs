@@ -131,7 +131,7 @@ Used when Overlay Header or Overlay Header Mobile is on.
 | --- | --- | --- |
 | **All Rows** toggle | Off | Every row gets the overlay look, not only the menu row. |
 | **Space Between Rows** size field | `0px` |  |
-| **Merge Rows** toggle | Off | The rows become one card. Needs All Rows and no space between rows. Shows when **All Rows** is on and **Space Between Rows** is empty. |
+| **Merge Rows** toggle | Off | The rows become one card. Needs All Rows and no space between rows. Shows when **All Rows** is on and **Space Between Rows** is empty or 0. |
 | **Width** size field | `100%` |  |
 | **Background** color picker | Header > Background | Before scrolling. |
 | **Active Background** color picker | Header > Background | While a dropdown is open or an item is hovered. |
