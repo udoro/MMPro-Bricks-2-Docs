@@ -38,7 +38,7 @@ Bricks' own sticky header settings (Settings > Template Settings > Header) are n
 
 ### State: Before Scrolling
 
-Shows when **Special Sticky/Overlay Styles** is on.
+Shows when **Sticky > Special Sticky/Overlay Styles** is on.
 
 At the top of the page. Empty: the normal color.
 
@@ -54,7 +54,7 @@ At the top of the page. Empty: the normal color.
 
 ### State: Before Scrolling, Menu Open
 
-Shows when **Special Sticky/Overlay Styles** is on.
+Shows when **Sticky > Special Sticky/Overlay Styles** is on.
 
 At the top of the page, while a dropdown is open or an item is hovered. Desktop only.
 
@@ -70,7 +70,7 @@ At the top of the page, while a dropdown is open or an item is hovered. Desktop 
 
 ### State: After Scrolling
 
-Shows when **Special Sticky/Overlay Styles** is on.
+Shows when **Sticky > Special Sticky/Overlay Styles** is on.
 
 Once the page has scrolled.
 
@@ -86,7 +86,7 @@ Once the page has scrolled.
 
 ### State: After Scrolling, Menu Open
 
-Shows when **Special Sticky/Overlay Styles** is on.
+Shows when **Sticky > Special Sticky/Overlay Styles** is on.
 
 Once the page has scrolled, while a dropdown is open or an item is hovered. Desktop only.
 
@@ -102,7 +102,7 @@ Once the page has scrolled, while a dropdown is open or an item is hovered. Desk
 
 ### State: Mobile Menu Open
 
-Shows when **Special Sticky/Overlay Styles** is on.
+Shows when **Sticky > Special Sticky/Overlay Styles** is on.
 
 While the mobile menu is open.
 

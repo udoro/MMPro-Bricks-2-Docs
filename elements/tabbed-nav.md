@@ -24,7 +24,7 @@ Desktop. On mobile, tabs open with a tap.
 | --- | --- | --- |
 | **Open Tabs On** dropdown | The mega menu's Open On | Options: Hover, Click. |
 | **Open First Tab** dropdown | Yes. With Tabbed Hero: No | Options: Yes, No. |
-| **Open First Tab On Mobile** dropdown | No | On a page, with Mobile Layout: Accordion. Options: Yes, No. Shows when **Mobile Layout** is not **Slide In**. |
+| **Open First Tab On Mobile** dropdown | No | On a page, with Mobile Layout: Accordion. Options: Yes, No. Shows when **Mobile > Mobile Layout** is not **Slide In**. |
 | **Close On Mouse Out** dropdown | No. With Tabbed Hero: Yes | Options: Yes, No. |
 
 ### Mobile

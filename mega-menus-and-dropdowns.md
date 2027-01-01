@@ -100,14 +100,14 @@ Set **Dropdowns > Offset Gap** on the DWC Nav, for example to `12px`. The panel 
 
 ## Stripe Style and Adaptive Height
 
-These change what happens when the mouse moves from one mega menu to the next. Select the **DWC Nav** and choose one in **Dropdown Animation**:
+These change what happens when the mouse moves from one mega menu to the next. Select the **DWC Nav**, open the **Dropdown Animation** group and choose one in **Animation**:
 
 * **Stripe Style:** one panel glides to the next menu and changes its size on the way. Give each mega menu its own **Panel Width** to see it well.
 * **Adaptive Height:** the header grows or shrinks to the height of the next menu.
 
 ![Stripe Style: the panel glides from one menu to the next](images/stripe-style.jpg)
 
-Style the panel in the **Dropdown Animation** group. You only see the movement on your live site.
+Style the panel in the same group. You only see the movement on your live site.
 
 ***
 

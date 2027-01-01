@@ -124,7 +124,7 @@ All on the **DWC Nav**.
 | 1.x | 2.0 |
 | --- | --- |
 | `minWidth`, and the breakpoint in the other code blocks | **Mobile Menu From** |
-| `stripeStyle`, `adaptiveHeight` | **Dropdown Animation** |
+| `stripeStyle`, `adaptiveHeight` | **Dropdown Animation > Animation** |
 | `menuAutoExpansion` | **Advanced > Menu Auto Expansion** |
 | `swipeToClose` | **Mobile Menu > Swipe To Close** |
 | `toolTip` | **Advanced > Tooltips** |

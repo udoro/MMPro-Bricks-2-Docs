@@ -17,7 +17,6 @@ Its settings style every item and every panel in it. A setting on a single DWC D
 | **Primary Color** color picker | `var(--primary, crimson)` | Hover color, underline, and buttons on hover. |
 | **Mobile Menu From** dropdown | `1200px` | At this width and below, the menu is the mobile menu. Options: the breakpoints of your site, or **Custom** for your own width. |
 | **Custom Width (px)** number field | Empty | Your own width, for example 1100. Shows when **Mobile Menu From** is **Custom**. |
-| **Dropdown Animation** dropdown | None | What happens when the mouse moves from one mega menu to the next. Stripe Style: one panel glides and resizes. Adaptive Height: the header grows or shrinks to the next menu. You see it on the live site, not in the builder. Options: None, Stripe Style, Adaptive Height. |
 | **CTA Button** dropdown | None | Turns the last menu items into buttons. Style them in the **CTA Buttons** group. Options: None, Last Item, Last 2 Items, Last 3 Items. |
 | **Non-Button Items Alignment** dropdown | With the buttons | Options: With the buttons, Left, Center. Shows when **CTA Button** is not **None**. |
 | **Preview Mobile Menu** toggle | Off | Shows the mobile menu open at mobile sizes. Builder only, no effect on the live site. |
@@ -147,7 +146,7 @@ For every panel: nested dropdowns and mega menus.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Parent-Relative Nested Dropdown** toggle | Off | Nested dropdowns open next to their item, not lined up with the menu. Shows when **Dropdown Animation** is **None**. |
+| **Parent-Relative Nested Dropdown** toggle | Off | Nested dropdowns open next to their item, not lined up with the menu. Shows when **Dropdown Animation > Animation** is **None**. |
 | **Nested Dropdown Width** size field | `200px` |  |
 | **Nested Offset Gap** size field | `0px` | Space between a dropdown and the one beside it. |
 | **Inline Padding** size field | A third of the item radius, at most 0.5em |  |
@@ -181,13 +180,14 @@ For every panel: nested dropdowns and mega menus.
 
 ### Dropdown Animation
 
-Shows when **Dropdown Animation** is not **None**.
-
 | Setting | Default | What it does |
 | --- | --- | --- |
-| **Animate Adaptive Content** toggle | Off | The content slides in from the side. Shows when **Dropdown Animation** is **Adaptive Height**. |
+| **Animation** dropdown | None | What happens when the mouse moves from one mega menu to the next. Stripe Style: one panel glides and resizes. Adaptive Height: the header grows or shrinks to the next menu. You see it on the live site, not in the builder. Options: None, Stripe Style, Adaptive Height. |
+| **Animate Adaptive Content** toggle | Off | The content slides in from the side. Shows when **Animation** is **Adaptive Height**. |
 
 **Style**
+
+Shows when **Animation** is not **None**.
 
 | Setting | Default | What it does |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ Shows when **Dropdown Animation** is not **None**.
 | **Border Style** dropdown | Solid | Options: Solid, Dashed, Dotted, Double. |
 | **Border Color** color picker | Dropdowns > Border Color |  |
 | **Shadow** shadow field | `0 0 30px rgb(39 50 59 / 10%)` |  |
-| **Stripe Radius** size field | `16px` | Shows when **Dropdown Animation** is **Stripe Style**. |
+| **Stripe Radius** size field | `16px` | Shows when **Animation** is **Stripe Style**. |
 
 ### Backdrop
 
@@ -300,7 +300,7 @@ Items moved into the header on mobile: DWC Menu Item > Relocation, DWC Mega Menu
 | **Hide Back Text** toggle | Off | Shows only the arrow. |
 | **Back Text** dropdown | Item name | Item name: the submenu you are in. Back to parent: where the button goes. Options: Item name, Back to parent. Shows when **Hide Back Text** is off. |
 | **Back To Home Menu Text** text field | `Main Menu` | The name of the main menu in the swipe tooltip, and in Back to parent. |
-| **Swipe Tooltip Text** text field | `Swipe > back to` | The parent name is added after it. Shows when **Tooltips** is not **Off**. |
+| **Swipe Tooltip Text** text field | `Swipe > back to` | The parent name is added after it. Shows when **Advanced > Tooltips** is not **Off**. |
 
 **Style**
 

@@ -12,7 +12,7 @@ See [Mega Menus & Dropdowns](../mega-menus-and-dropdowns.md#mega-menus).
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Query loop** toggle | Off | Repeats this element for every result. |
-| **Query** query field | Empty | Bricks' own query settings. Shows when **Query loop** is on. |
+| **Query** query field | Empty | Bricks' own query settings. Shows when **Query Loop > Query loop** is on. |
 | **Text** text field | `Mega Menu` |  |
 | **Link** link field | Empty | The text links to this page. The arrow opens the panel. |
 | **Panel Width** text field | As set on the DWC Nav | A size, or a selector to match its width. Full width: `.dwc-header`. |

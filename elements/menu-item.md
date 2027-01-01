@@ -12,7 +12,7 @@ To build an item from your own elements, turn on **Custom Link Content**. See [B
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Query loop** toggle | Off | Repeats this element for every result. |
-| **Query** query field | Empty | Bricks' own query settings. Shows when **Query loop** is on. |
+| **Query** query field | Empty | Bricks' own query settings. Shows when **Query Loop > Query loop** is on. |
 | **Text** text field | `Link Item` | Shows when **Custom Link Content** is off. |
 | **Link** link field | `#` | Shows when **Custom Link Content** is off. |
 | **Custom Link Content** toggle | Off | Shows the elements you add inside instead of Text and Link. |
