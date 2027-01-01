@@ -10,7 +10,7 @@ One tab. It goes inside the **DWC Tab List**. The tab's content goes inside the 
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Query loop** toggle | Off | Repeats this element for every result. |
-| **Query** query field | Empty | Bricks' own query settings. Shows when **Query Loop > Query loop** is on. |
+| **Query** query field | Empty | Bricks' own query settings. Shows when **Query loop** is on. |
 | **Text** text field | `Tab` |  |
 | **Link** link field | Empty | The name links to this page. The arrow opens the tab. |
 | **Icon** icon picker | None | Before the tab's name. |
