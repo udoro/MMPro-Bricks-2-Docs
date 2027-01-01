@@ -27,9 +27,9 @@ Open the **Mobile Menu** group.
 | Setting | What it does |
 | --- | --- |
 | **Slide In Direction** | Where the menu comes from. **Expand Down (from Header)** unrolls it under the header. |
-| **Fullscreen Mobile Menu** | The menu covers the whole screen, over the header. |
+| **Fullscreen Mobile Menu** | The menu covers the whole screen, over the header. Only the logo and the close button stay. To hide the logo too, turn on **Hide Mobile Logo In Fullscreen**. |
 | **Fade In Items** | The items appear one after another. |
-| **Fade Header Items While Open** | The logo and the other items in the header fade out while the menu is open. The menu button stays. |
+| **Fade Header Items While Open** | The logo and the other items in the header fade out while the menu is open. The menu button stays. Not with **Fullscreen Mobile Menu**, which covers them anyway. |
 | **Width**, **Background** and **Speed** | How the menu looks and how fast it opens. |
 
 Style the items in the **Mobile Menu Items** group. They have their own colors and sizes, so a change to your desktop menu doesn't change them.

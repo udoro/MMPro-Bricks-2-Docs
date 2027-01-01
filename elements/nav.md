@@ -237,12 +237,12 @@ The mobile menu can also show on desktop (Offcanvas Mode), so it has its own set
 | **Slide In Direction** dropdown | Right | Options: Right, Left, Top, Bottom, Right Top, Right Bottom, Expand Down (from Header). |
 | **Submenu Reveal** dropdown | Slide | Slide: a new panel slides in. Accordion: opens below its item. Options: Slide, Accordion. |
 | **Fade Items On Slide** toggle | Off | The items fade out as a submenu slides in. Shows when **Submenu Reveal** is not **Accordion**. |
-| **Fade Header Items While Open** toggle | Off | The logo and items in the header fade out. The toggle stays. |
+| **Fade Header Items While Open** toggle | Off | The logo and items in the header fade out. The toggle stays. Shows when **Fullscreen Mobile Menu** is off. |
 | **Fade In Items** toggle | Off | The items fade in one after another. |
 | **Fullscreen Mobile Menu** toggle | Off | Covers the whole screen, above the header. |
 | **Transparent Mobile Top** dropdown | On | No background behind the close button. Shows when **Fullscreen Mobile Menu** is off. |
 | **Mobile Logo** image field | The header's logo | Shows when **Fullscreen Mobile Menu** is on and **Hide Mobile Logo In Fullscreen** is off. |
-| **Hide Mobile Logo In Fullscreen** toggle | Off | Shows when **Fullscreen Mobile Menu** is on. |
+| **Hide Mobile Logo In Fullscreen** toggle | Off | Only the close button stays at the top. Shows when **Fullscreen Mobile Menu** is on. |
 | **Swipe To Close** dropdown | On | Swipe to close the menu or go back from a submenu. |
 | **Reset Nav At Breakpoint** dropdown | On | Closes open menus when the screen crosses the mobile breakpoint. |
 
