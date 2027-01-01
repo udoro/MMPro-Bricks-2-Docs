@@ -27,10 +27,14 @@ This documentation covers version **2.0.0**.
 * **Fully responsive.** On small screens your menu becomes a mobile menu that slides in from any side. Submenus slide in or open in place, and visitors can swipe to go back.
 * **Offcanvas Mode.** The mobile menu on every screen size, opened by the menu button.
 * **Sticky and overlay.** Settings of the header: it stays at the top, hides rows while the page scrolls, or floats over your first section.
+* **Liquid Glass.** A glass header that bends the page behind it, in Chrome and Edge. Other browsers show a blur. See [Liquid Glass](sticky-and-overlay.md#liquid-glass).
 * **Open in Menu.** Any link on your site can open a menu in the header.
 * **WordPress menus and query loops.** Fill the menu from **Appearance > Menus**, or from your posts and categories.
 * **Templates.** Ready mega menus, headers and pages in the Bricks builder. See [Templates](templates.md).
+* **Keyboard and screen readers.** They work from the start. See [Accessibility](mega-menus-and-dropdowns.md#accessibility).
 * **AI agents.** Your agent can build the header for you, through Bricks' own AI tools. See [AI Connector](ai-connector/README.md).
+
+You can try the settings before you install anything, in the [playground](https://playground.designwithcracka.com/mega-menu-pro-bricks/).
 
 ***
 

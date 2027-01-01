@@ -114,4 +114,23 @@ Style the panel in the same group. You only see the movement on your live site.
 ## Good to know
 
 * **Build content that can get narrow.** In [Offcanvas Mode](mobile-menu.md#offcanvas-mode), a mega menu opens in a narrow panel on a large screen too. Bricks' breakpoints look at the screen, so they don't help there. Use a grid that wraps by itself, like the one in the sample content.
-* **Keyboard.** Visitors can open menus with the arrow keys, Enter and Space, and close them with Escape. You don't have to set this up.
+
+***
+
+## Accessibility
+
+This works by itself. You don't have to set it up.
+
+| Key | What it does |
+| --- | --- |
+| **Tab** | Goes to the next link or button |
+| **Arrow keys** | Move through the menu and into its lists |
+| **Enter** or **Space** | Opens or closes a menu |
+| **Home** and **End** | Go to the first or last link of a list |
+| **Escape** | Goes back one level, or closes the menu |
+
+* **Mobile menu:** while it's open, the Tab key stays inside the menu and its button.
+* **Screen readers** say if a menu is open or closed, and which link is the current page.
+* **Less motion:** if a visitor has turned off animations on their device, menus open without sliding.
+
+Is your site in another language? Then translate the names that screen readers say: **Aria Label** on the **DWC Nav**, the **DWC Logo** and the **DWC Mobile Toggle**.
