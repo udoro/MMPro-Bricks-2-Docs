@@ -12,7 +12,7 @@ Our templates are inside the Bricks builder, in the same window as your own temp
 | **Headers** (14 and counting) | A complete header with its menus | The version with **Demo Layouts** in its name, and All Access members |
 | **Pages** (14 and counting) | The demo page that goes with each header | The same |
 
-New ones show up by themselves. To see the headers and pages live, open the [demo site](https://demolayouts2.designwithcracka.com/).
+New ones show up by themselves. To see the headers and pages live, open the [demo site](https://mega-menu-pro-bricks.designwithcracka.com/).
 
 ***
 
