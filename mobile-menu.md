@@ -49,8 +49,8 @@ To use another way for one submenu only, select that **DWC Dropdown** or **DWC M
 
 Open the **Back Button** group.
 
-* **Back Text**: **Back to parent** shows the name of the menu you go back to. **Dropdown title** shows the name of the open submenu.
-* **Back To Home Menu Text**: the text in the first level of submenus. It's `Main Menu` until you change it.
+* **Back Text**: **Item name** (the default) shows the submenu your visitors are in, for example "Company". **Back to parent** shows where the button goes, for example "Back to Services".
+* **Back To Home Menu Text**: the name of the main menu, `Main Menu` until you change it. Visitors see it in the swipe tooltip, and in the first level of submenus with **Back to parent**.
 * **Hide Back Text**: only the arrow stays.
 
 Visitors can also swipe to go back or to close the menu. To turn that off, set **Mobile Menu > Swipe To Close** to **Off**.

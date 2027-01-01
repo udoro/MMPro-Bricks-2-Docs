@@ -75,8 +75,8 @@ All on the **DWC Header**, unless the table says something else.
 | `data-fullscreen-mobile-menu` | Not needed. The mobile menu works with any number of rows. To cover the whole screen: DWC Nav, **Mobile Menu > Fullscreen Mobile Menu**. |
 | `data-hide-mobile-logo` | DWC Nav, **Mobile Menu > Hide Mobile Logo In Fullscreen** |
 | `data-overlay-header-optimize-adaptive-height`, `data-fix-centered-logo-fouc` | Not needed. |
-| `data-no-overlay` on a page | The same |
-| `data-no-overlay-offset-padding` on a page | `data-no-padding` on the first section |
+| `data-no-overlay` on a page | Still works. New: **Overlay Header** in the page's own settings. See [Change it on one page](sticky-and-overlay.md#change-it-on-one-page). |
+| `data-no-overlay-offset-padding` on a page | Still works. New: **Offset Section Padding** in the page's own settings. |
 
 ### Attributes on Nav (Nestable)
 
@@ -94,7 +94,7 @@ All on the **DWC Nav**, unless the table says something else.
 | `preview-buffer` | **Dropdowns > Preview Buffer Zone** |
 | `data-slide-in-direction` | **Mobile Menu > Slide In Direction** |
 | `data-submenu-reveal` | **Mobile Menu > Submenu Reveal**. `expand` is now **Accordion**. |
-| `data-back-text` | **Back Button > Back Text** and **Back To Home Menu Text** |
+| `data-back-text` | The back button now shows the name of the open submenu. For the text of 1.x, set **Back Button > Back Text** to **Back to parent**. Change "Main Menu" in **Back To Home Menu Text**. |
 | `data-hide-close-bar` | **Back Button > Hide Back Text**. The arrow stays. |
 | `data-tooltip-back-text` | **Back Button > Swipe Tooltip Text** |
 | `data-show-mobile-logo` | The header's logo stays in view. In a fullscreen menu: **Mobile Menu > Mobile Logo**. |

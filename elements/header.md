@@ -123,7 +123,7 @@ Used when Overlay Header or Overlay Header Mobile is on.
 | **Overlay Header** toggle | Off | The header floats over the first section. |
 | **Overlay Header Mobile** toggle | Off | The same on mobile. |
 | **See-Through on Mobile** dropdown | On | Off: every row turns solid when the menu slides in from the top. Shows when **Overlay Header Mobile** is on. |
-| **Offset Section Padding** toggle | Off | Pads the first section so the header doesn't cover it. Skip a section with the attribute `data-no-padding`. |
+| **Offset Section Padding** toggle | Off | Pads the first section so the header doesn't cover it. One page can turn it off in its Page settings. |
 
 **Style**
 

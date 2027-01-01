@@ -298,8 +298,8 @@ Items moved into the header on mobile: DWC Menu Item > Relocation, DWC Mega Menu
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Hide Back Text** toggle | Off | Shows only the arrow. |
-| **Back Text** dropdown | Back to parent | Options: Back to parent, Dropdown title. Shows when **Hide Back Text** is off. |
-| **Back To Home Menu Text** text field | `Main Menu` | In first-level submenus. Shows when **Hide Back Text** is off. |
+| **Back Text** dropdown | Item name | Item name: the submenu you are in. Back to parent: where the button goes. Options: Item name, Back to parent. Shows when **Hide Back Text** is off. |
+| **Back To Home Menu Text** text field | `Main Menu` | The name of the main menu in the swipe tooltip, and in Back to parent. |
 | **Swipe Tooltip Text** text field | `Swipe > back to` | The parent name is added after it. Shows when **Tooltips** is not **Off**. |
 
 **Style**

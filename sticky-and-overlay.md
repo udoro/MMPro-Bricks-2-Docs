@@ -83,15 +83,32 @@ Change **Distortion**, **Surface Depth**, **Shininess** and **Saturate** until y
 
 ***
 
-## Turn it off on one page
+## Change it on one page
 
-Open the page with Bricks, select its first section, and go to **Style > Attributes**. Add one of these names and leave the value empty:
+A page can have its own sticky and overlay header. For example: an overlay header only on the home page.
 
-| Attribute | What it does on that page |
+1. Open the page with Bricks. Not the header, the page itself.
+2. Click the gear icon in the toolbar at the top, then **Page settings**.
+3. Open the **Mega Menu Pro** group and choose what this page needs. The header in the canvas changes at once.
+4. Save.
+
+| Setting | Choices |
 | --- | --- |
-| `data-no-sticky` | The header isn't sticky. |
-| `data-no-overlay` | The header doesn't float over the page. |
-| `data-no-padding` | The section gets no extra space from **Offset Section Padding**. |
+| **Sticky Header** | **On** or **Off** |
+| **Overlay Header** | **On**, **Desktop only** or **Off** |
+| **Special Sticky/Overlay Styles** | **On** or **Off**. With **Off**, the header keeps its normal colors. |
+| **Offset Section Padding** | **On** or **Off** |
+
+Leave a setting empty to follow the **DWC Header**. Colors, widths and the size of the padding always come from the **DWC Header**.
+
+**Example: overlay only on the home page.** Leave **Overlay Header** off on the **DWC Header**. On the home page, set **Overlay Header** to **On**.
+
+**Example: a page with a light first section.** Your header starts with white text, and on this page you can't read it. Set **Special Sticky/Overlay Styles** to **Off** on that page. The header still floats, with its normal colors.
+
+Good to know:
+
+* With **Overlay Header** set to **Off**, the special styles go off too. To keep them, set **Special Sticky/Overlay Styles** to **On**.
+* You can do the same in a single post, archive or content template. It then counts for every page that uses the template. If a page has its own setting, the page wins.
 
 ***
 

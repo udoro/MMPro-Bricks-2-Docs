@@ -71,7 +71,7 @@ The mobile menu starts at 1200px. If your browser window is narrower than that, 
 ## My header isn't sticky
 
 * Turn on **Sticky > Sticky Header** on the **DWC Header**. The sticky setting in Bricks' Template settings does nothing here.
-* Is it only on one page? Look for the attribute `data-no-sticky` on that page's sections.
+* Is it only on one page? Look in that page's **Page settings > Mega Menu Pro**. See [Change it on one page](sticky-and-overlay.md#change-it-on-one-page).
 
 ***
 
