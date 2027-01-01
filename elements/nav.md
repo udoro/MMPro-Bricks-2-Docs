@@ -213,6 +213,7 @@ Shows when **Animation** is not **None**.
 | Setting | Default | What it does |
 | --- | --- | --- |
 | **Enable** toggle | Off | On desktop, the logo sits in the middle of the items. |
+| **Logo Gap** size field | 12px more than Gap Between Items | Space on each side of the logo. Shows when **Enable** is on. |
 | **Center Guide** dropdown | On | A center line that only logged-in admins see. Shows when **Enable** is on. |
 | **Force Perfect Centering** dropdown | On | Adds space so the logo is exactly in the center. Shows when **Enable** is on. |
 | **Nudge (px)** number field | `0` | Negative: left. Positive: right. From -200 to 200. Shows when **Enable** is on. |

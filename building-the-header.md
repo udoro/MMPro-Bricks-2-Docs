@@ -80,6 +80,8 @@ With an SVG, the logo can change its color when the page scrolls. See [Different
 
 On desktop, the logo then sits between your menu items. With an odd number of items, **Logo Position With Odd Count** puts it before or after the middle one.
 
+To change the space between the logo and the items next to it, set **Logo Gap**. The other items keep their own gap.
+
 While you're logged in, you see a line at the center of the page, so you can check the position. Visitors never see it. To hide it, set **Center Guide** to **Off**.
 
 ***
