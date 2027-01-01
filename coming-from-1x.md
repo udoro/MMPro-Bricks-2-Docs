@@ -14,13 +14,10 @@ No. **Your 1.x header keeps working,** also with the plugin installed. It gets i
 
 You can use both on one site, for example your 1.x header on the live site while you build the new one.
 
-**Stay on 1.x for now if you use:**
+**Not in 2.0:**
 
-* **the sidebar navigation.** It isn't part of 2.0.
-* **Adaptive Header Styling.** It isn't in 2.0 yet.
-
-These small options aren't in 2.0 either:
-
+* the sidebar navigation
+* Adaptive Header Styling (not yet)
 * the lines between menu items (`--menu-item-separator-*`)
 * the tablet style with two columns (`data-mobile-special-style`)
 
