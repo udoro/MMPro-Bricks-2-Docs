@@ -4,6 +4,11 @@ icon: clock-rotate-left
 
 # Changelog
 
+## Version 2.0.1 - January 2, 2027
+
+* **Fixed:** with Liquid Glass on, the header now shows its soft shadow, and the **Shadow** field works. Don't want a shadow? Type `none` in the field.
+* **Fixed:** when you're logged in, links to a section no longer stop behind the header.
+
 ## Version 2.0.0 - January 1, 2027
 
 Mega Menu Pro is now a plugin with its own Bricks elements. It's a free upgrade for everyone who has 1.x.
